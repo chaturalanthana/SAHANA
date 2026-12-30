@@ -75,4 +75,3 @@ desktop.ini
 # Local embedded PostgreSQL data
 .pgdata/
 apps/api/test/.test-env.json
-config.bat
